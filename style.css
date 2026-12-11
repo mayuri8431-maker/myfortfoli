@@ -1,0 +1,185 @@
+/*ตั้งค่าพื้นฐาน */
+* {
+    margin: 0; /* ลบระยะห่างรอบ ๆ องค์ประกอบทั้งหมด */
+    padding: 0; /* ลบระยะห่างภายในองค์ประกอบทั้งหมด */
+    box-sizing: border-box;/* กำหนดให้ขนาดขององค์ประกอบรวมถึง padding และ border */
+
+}
+
+body {/* กำหนดสไตล์สำหรับองค์ประกอบ body */
+    font-family: "Quantico", sans-serif;/* กำหนดฟอนต์ของหน้าเว็บ */
+    font-weight: 800;/* กำหนดความหนาของฟอนต์ */
+    font-style: normal;/* กำหนดสไตล์ของฟอนต์ */
+    background-color: rgb(253, 253, 253);/* กำหนดสีพื้นหลังของหน้าเว็บ */
+}
+
+.browser {/* กำหนดสไตล์สำหรับองค์ประกอบที่มีคลาส "browser" */
+    max-width: 1980px;/* กำหนดความกว้างสูงสุดขององค์ประกอบ */
+    margin: auto;/* จัดกึ่งกลางองค์ประกอบในแนวนอน */
+    background-color: rgb(166, 101, 230);/* กำหนดสีพื้นหลังขององค์ประกอบ */
+    border-radius: 18px;/* กำหนดรัศมีของมุมขององค์ประกอบ */
+    overflow: hidden;/* ซ่อนเนื้อหาที่เกินขอบเขตขององค์ประกอบ */
+    box-shadow: 0px 8px 30px rgba(194, 120, 255, 0.9);/* กำหนดเงาขององค์ประกอบ */
+}
+
+.navbar {/* กำหนดสไตล์สำหรับองค์ประกอบที่มีคลาส "navbar" */
+    display: flex;/* กำหนดให้เป็น flex container */
+    justify-content: space-between;/* จัดวางองค์ประกอบภายในให้มีระยะห่างเท่ากัน */
+    align-items: center;/* จัดวางองค์ประกอบภายในให้อยู่กึ่งกลางในแนวตั้ง */
+    padding: 24px 5%;/* กำหนดระยะห่างภายในองค์ประกอบ */
+    background-color: rgba(205, 207, 230, 0.208);/* กำหนดสีพื้นหลังขององค์ประกอบ */
+}
+
+.logo {/* กำหนดสไตล์สำหรับองค์ประกอบที่มีคลาส "logo" */
+    color: rgb(46, 45, 45);/* กำหนดสีของข้อความ */
+    font-size: 30px;/* กำหนดขนาดของฟอนต์ */
+    font-weight: 500;/* กำหนดความหนาของฟอนต์ */
+}
+
+.nav-links {/* กำหนดสไตล์สำหรับองค์ประกอบที่มีคลาส "nav-links" */
+    display: flex;/* กำหนดให้เป็น flex container */
+    gap: 30px;/* กำหนดระยะห่างระหว่างองค์ประกอบภายใน */
+}
+
+.nav-links a {
+    text-decoration: none;/* ลบเส้นใต้ของลิงก์ */
+    font-size: 17px;/* กำหนดขนาดของฟอนต์ */
+    color: rgb(49, 48, 48);/* กำหนดสีของข้อความ */
+    transition: color 0.3s ease;/* กำหนดการเปลี่ยนสีของข้อความเมื่อ hover */
+}
+
+.nav-links a:hover {
+    color: rgb(75, 91, 237);/* กำหนดสีของข้อความเมื่อ hover */
+}
+
+.hero {
+    background-color: rgb(255, 255, 255);
+    align-items: center;
+    justify-content: center;
+    padding: 60px 0;
+    gap: 50px;
+    display: flex;
+    min-height: 200px;
+}
+
+.Profile-icon {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background:#faf9fd;
+    border: 5px solid #d1c1fb;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/*โปรไฟล์ไอคอน*/
+.Profile-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.head {
+    width: 65px;
+    height: 65px;
+    background:#44576c;
+    border-radius: 60%; 
+    position: absolute;
+    top: 15%;
+    left: 33%;
+}
+
+.body {
+    width: 100px;
+    height: 100px;
+    background:#020508;
+    border-radius: 50px 50px 0 0; 
+    position: absolute;
+    bottom: 0px;
+    left: 24%;
+}
+
+.hero-text h1 { font-size: 40px; font-weight: 400; text-align: center; }
+.hero-text p  { font-size: 25px; color: black; line-height: 1.5; }
+
+/* Project Section */
+.projects    { padding: 20px 40px 30px; background: #fffdfd; }
+.projects h2 { margin-bottom: 20px; font-size: 24px; }
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.project-card {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: .5s;
+}
+.project-card:hover { transform: translateY(-15px); }
+
+.project-image {
+    height: 160px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    color: #333;
+}
+.project-one   { background: #dbe4ee; }
+.project-two   { background: #a7f0c4; }
+.project-three { background: #fdd0b5; }
+
+.line {
+    display: block;
+    height: 7px;
+    margin-bottom: 8px;
+    border-radius: 10px;
+    background: #dbe4ee;
+}
+.line-long  { width: 100%; }
+.line-short { width: 65%; }
+
+/* Contact Section */
+.contact {
+    background: #d594f2;
+    padding: 30px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+.contact h2 { font-size: 20px; margin-bottom: 8px; }
+.contact p  { font-size: 17px; color: white; }
+
+.contact-from { display: flex; flex-direction: column; gap: 10px; }
+
+.contact input,
+.contact textarea,
+.contact button {
+    border: none;
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 14px;
+}
+.contact input,
+.contact textarea { background: white; outline: none; }
+.contact textarea { height: 80px; resize: vertical; }
+
+.contact button {
+    padding: 10px;
+    border-radius: 30px;
+    background: #6528ea;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+.contact button:hover { background: #4b1bb5; }
